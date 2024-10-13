@@ -18,3 +18,17 @@ header {
         border-radius: 6%;
     }
 }
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+}
+
+.avatar img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: block;
+}
