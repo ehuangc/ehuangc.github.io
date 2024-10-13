@@ -1,6 +1,6 @@
 theme: jekyll-theme-minimal
 name: Edward C. Huang
+avatar: /assets/images/avatar.jpeg
 
 show_downloads: false
-
-avatar: /assets/images/avatar.jpeg
+font: "Serif"
