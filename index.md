@@ -1,1 +1,1 @@
-Hi! I am a student at Stanford University completing a B.S. and M.S. in Computer Science, both with a concentration in AI.
+Hi! I am a researcher in computational population genetics. I am a recent graduate of Stanford University, where I completed a B.S. and M.S. in Computer Science. During the 2025-26 academic year, I will conduct a Fulbright research grant developing and applying ancient DNA software methods at the Max Planck Institute for Evolutionary Anthropology in Leipzig, Germany.
