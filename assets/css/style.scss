@@ -16,9 +16,14 @@ header {
     }
 }
 
+.avatar {
+    float: left;
+    margin: 0 1em 1em 0;
+  }
+
 .avatar img {
-    max-width: 30%;
+    max-width: 50%;
     height: auto;
     display: block;
-    border-radius: 20%;
+    border-radius: 10%;
 }
