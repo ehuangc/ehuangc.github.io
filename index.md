@@ -1,1 +1,4 @@
-Hi! I am a researcher in computational population genetics. I am a recent graduate of Stanford University, where I completed a B.S. and M.S. in Computer Science. During the 2025-26 academic year, I will conduct a Fulbright research grant developing and applying ancient DNA software methods at the Max Planck Institute for Evolutionary Anthropology in Leipzig, Germany.
+Hi! I am a researcher of computational population genetics.
+
+
+I recently graduated from [Stanford University](https://www.stanford.edu) with a B.S. and M.S. in Computer Science. During the 2025-26 academic year, I will conduct a Fulbright research grant developing and applying ancient DNA software methods at the [Max Planck Institute for Evolutionary Anthropology](https://www.eva.mpg.de/).
