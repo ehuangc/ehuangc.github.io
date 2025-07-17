@@ -24,3 +24,9 @@ header {
     height: auto;
     border-radius: 5%;
 }
+
+.site-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+  }
