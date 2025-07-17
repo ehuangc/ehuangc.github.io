@@ -1,3 +1,8 @@
+---
+title: About
+show_in_nav: true
+nav_order: 1
+---
 Hi! I am a researcher in computational population genetics.
 
 
