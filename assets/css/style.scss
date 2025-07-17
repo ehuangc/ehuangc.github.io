@@ -18,8 +18,9 @@ header {
 
 .avatar img {
     float: left;
+    display: block;
+    margin: 0 1em 1em 0;
     max-width: 40%;
     height: auto;
     border-radius: 5%;
-    display: inline;
 }
