@@ -17,13 +17,13 @@ header {
 }
 
 .avatar {
-    float: left;
+    display: inline-block;
     margin: 0 1em 1em 0;
+  
+    img {
+      float: left;
+      max-width: 40%;
+      height: auto;
+      border-radius: 5%;
+    }
   }
-
-.avatar img {
-    max-width: 40%;
-    height: auto;
-    display: block;
-    border-radius: 10%;
-}
