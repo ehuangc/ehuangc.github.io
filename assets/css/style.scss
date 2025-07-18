@@ -24,10 +24,6 @@ color: darkgreen;
 }
 
 header {
-  display: flex;
-  flex-direction: column;
-  height: 100vh;
-
   h1 {
     text-align: left;
     margin-bottom: 0.5em;
@@ -76,9 +72,7 @@ header {
   }
 
   .theme-acknowledgment {
-    margin-top: auto;
     font-size: 16px;
-    padding: 10em 0;
   }
 }
 
