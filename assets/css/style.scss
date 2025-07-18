@@ -54,3 +54,16 @@ header {
   height: auto;
   border-radius: 5%;
 }
+
+a {
+    color: forestgreen;
+}
+  
+a:visited {
+color: forestgreen;
+}
+
+a:hover,
+a:focus {
+color: darkgreen;
+}
