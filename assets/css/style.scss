@@ -24,9 +24,9 @@ color: darkgreen;
 }
 
 header {
-  display: flex;
-  flex-direction: column;
-  
+  display: flex !important;
+  flex-direction: column !important;
+
   h1 {
     text-align: right;
     margin-bottom: 0.5em;
