@@ -33,18 +33,16 @@ header {
     margin-bottom: 0.5em;
   }
 
-  .site-nav {
-    ul {
-      position: static !important;
-      font-size: 24px;
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: flex-end;
-    }
+  .site-nav ul {
+    float: unset;  // Fixes issue where navbar sometimes doesn't align with header
+    font-size: 24px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
   }
 
   .social-icons {
