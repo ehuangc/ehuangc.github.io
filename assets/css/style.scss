@@ -66,6 +66,12 @@ header {
       }
     }
   }
+
+  .theme-acknowledgment {
+    margin-top: auto;
+    font-size: 16px;
+    padding: 1em 0;
+  }
 }
 
 .avatar img {
@@ -75,12 +81,4 @@ header {
   max-width: 40%;
   height: auto;
   border-radius: 5%;
-}
-
-.theme-acknowledgment {
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  font-size: 16px;
-  padding: 0.5em 1em;
 }
