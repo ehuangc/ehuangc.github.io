@@ -80,7 +80,8 @@ header {
   }
 }
 
-@media screen and (max-width: 64em) {
+// jekyll-theme-minimal switches to one-column layout when width <960px
+@media screen and (max-width: 960px) {
   header {
     h1 {
       text-align: left;
@@ -88,7 +89,7 @@ header {
 
     .site-nav {
       justify-content: flex-start;
-      
+
       ul {
         align-items: flex-start;
       }
