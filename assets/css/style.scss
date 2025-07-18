@@ -49,6 +49,10 @@ header {
       font-size: 1.25em;
       margin: 0 0.3em;
 
+      &:first-child {
+        margin-left: 0;
+      }
+
       &:last-child {
         margin-right: 0;
       }
@@ -68,6 +72,26 @@ header {
     font-size: 16px;
     text-align: right;
     margin-top: 0.5em;
+  }
+}
+
+@media screen and (max-width: 64em) {
+  header {
+    h1 {
+      text-align: left;
+    }
+
+    .site-nav ul {
+      align-items: flex-start;
+    }
+
+    .social-icons {
+      justify-content: flex-start;
+    }
+
+    .theme-acknowledgment {
+      text-align: left;
+    }
   }
 }
 
