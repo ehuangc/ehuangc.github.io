@@ -43,10 +43,6 @@ header {
       font-size: 1.25em;
       margin: 0 0.5em;
 
-      i {
-        transition: transform 0.2s ease-in-out;
-      }
-
       &:hover i {
         transform: scale(1.2);
       }
