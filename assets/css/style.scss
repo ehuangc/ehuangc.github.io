@@ -25,7 +25,7 @@ color: darkgreen;
 
 header {
   height: 100vh;
-  
+
   h1 {
     text-align: left;
     margin-bottom: 0.5em;
@@ -57,6 +57,10 @@ header {
     a {
       font-size: 1.25em;
       margin: 0 0.3em;
+
+      &:first-child {
+        margin-left: 0;
+      }
 
       i {
         color: #303030;
