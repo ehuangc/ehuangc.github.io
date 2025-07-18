@@ -24,8 +24,9 @@ color: darkgreen;
 }
 
 header {
-  display: flex !important;
-  flex-direction: column !important;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
 
   h1 {
     text-align: right;
@@ -33,9 +34,6 @@ header {
   }
 
   .site-nav {
-    display: flex;
-    justify-content: flex-end;
-
     ul {
       font-size: 24px;
       list-style: none;
@@ -86,13 +84,13 @@ header {
 // jekyll-theme-minimal switches to one-column layout when width <960px
 @media screen and (max-width: 960px) {
   header {
+    align-items: flex-start;
+
     h1 {
       text-align: left;
     }
 
     .site-nav {
-      justify-content: flex-start;
-
       ul {
         align-items: flex-start;
       }
