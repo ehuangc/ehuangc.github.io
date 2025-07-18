@@ -33,6 +33,23 @@ header {
       text-align: center;
     }
   }
+
+  .social-icons {
+    display: flex;
+    justify-content: center;
+    margin-top: 1em;
+
+    a {
+      color: #303030;
+      font-size: 1.5em;
+      margin: 0 0.5em;
+      transition: color 0.3s ease;
+
+      &:hover {
+        color: #000;
+      }
+    }
+  }
 }
 
 .avatar img {
