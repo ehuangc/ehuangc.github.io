@@ -40,15 +40,14 @@ header {
     margin-top: 1em;
 
     a {
-      font-size: 1.25em;
+      font-size: 1.5em;
       margin: 0 0.5em;
-      
+
       i {
-        color: #303030;
+        color: gray;
       }
 
       &:hover i {
-        transform: scale(1.1);
         color: darkgreen;
       }
     }
