@@ -10,6 +10,19 @@ body {
   font-family: 'Crimson Pro', serif;
 }
 
+a {
+    color: forestgreen;
+}
+  
+a:visited {
+color: forestgreen;
+}
+
+a:hover,
+a:focus {
+color: darkgreen;
+}
+
 header {
   h1 {
     text-align: center;
@@ -55,24 +68,7 @@ header {
   }
 }
 
-.avatar img {
-  float: left;
-  display: block;
-  margin: 0 1em 0.25em 0;
-  max-width: 40%;
-  height: auto;
-  border-radius: 5%;
-}
-
-a {
-    color: forestgreen;
-}
-  
-a:visited {
-color: forestgreen;
-}
-
-a:hover,
-a:focus {
-color: darkgreen;
+.theme-acknowledgment {
+  text-align: left;
+  font-size: 12px;
 }
