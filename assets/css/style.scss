@@ -68,6 +68,15 @@ header {
   }
 }
 
+.avatar img {
+  float: left;
+  display: block;
+  margin: 0 1em 0.25em 0;
+  max-width: 40%;
+  height: auto;
+  border-radius: 5%;
+}
+
 .theme-acknowledgment {
   text-align: left;
   font-size: 12px;
