@@ -8,7 +8,7 @@ nav_order: 2
 <br>
 C. M. Malanoski, S. Finnegan, **E. C. Huang**, L. Blake, C. Mac Niocaill, E. E. Saupe
 <br>
-*Science* 391, 285–289 (2026)
+*Science* (2026)
 <br>
 \[[Article](https://www.science.org/doi/abs/10.1126/science.adv2627){:target="_blank" rel="noopener noreferrer"}\]
 
