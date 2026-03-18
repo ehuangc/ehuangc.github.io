@@ -97,7 +97,7 @@ header {
   float: left;
   display: block;
   margin: 0 1em 0.25em 0;
-  max-width: 40%;
+  max-width: min(200px, 40%);
   height: auto;
   border-radius: 5%;
 }
