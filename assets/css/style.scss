@@ -3,13 +3,22 @@
 @import "{{ site.theme }}";
 @import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,500;1,600&display=swap');
 
-// Widen content area beyond theme default (860px wrapper, 500px section)
-.wrapper {
-  width: 960px;
-}
+// Widen content area beyond theme default (860px wrapper, 500px section).
+// This change also slightly reduces the space between the sidebar and content.
+// Set breakpoint = wrapper + (2 * body padding) so the wider layout only
+// applies when the viewport can actually fit it.
+$wrapper-width: 900px;
+$section-width: 550px;
+$body-padding: 50px; // matches theme's body padding
 
-section {
-  width: 600px;
+@media screen and (min-width: #{$wrapper-width + 2 * $body-padding}) {
+  .wrapper {
+    width: $wrapper-width;
+  }
+
+  section {
+    width: $section-width;
+  }
 }
 
 body {
