@@ -97,6 +97,12 @@ header {
 
 // jekyll-theme-minimal switches to one-column layout when width <960px
 @media screen and (max-width: 960px) {
+  // Contain floated images (e.g. avatar) so the theme's bottom border
+  // can render below them instead of cutting through.
+  section {
+    overflow: hidden;
+  }
+
   header {
     align-items: flex-start;
     text-align: left;
