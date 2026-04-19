@@ -10,6 +10,10 @@ Some of my favorite pieces of the internet.
 <br>
 James Somers
 
+[Famine, Affluence, and Morality](https://www.jstor.org/stable/2265052){:target="_blank" rel="noopener noreferrer"}
+<br>
+Peter Singer
+
 [ChatGPT and the Meaning of Life](https://scottaaronson.blog/?p=9030){:target="_blank" rel="noopener noreferrer"}
 <br>
 Harvey Lederman
