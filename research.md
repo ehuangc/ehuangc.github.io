@@ -6,7 +6,7 @@ nav_order: 2
 
 **Fault-tolerant pedigree reconstruction from pairwise kinship relations**
 <br>
-**E. C. Huang**, K. A. Li, V. M. Narasimhan
+**E.&nbsp;C.&nbsp;Huang**, K.&nbsp;A.&nbsp;Li, V.&nbsp;M.&nbsp;Narasimhan
 <br>
 *Bioinformatics* (2026)
 <br>
@@ -14,7 +14,7 @@ nav_order: 2
 
 **Paleogeography modulates marine extinction risk throughout the Phanerozoic**
 <br>
-C. M. Malanoski, S. Finnegan, **E. C. Huang**, L. Blake, C. Mac Niocaill, E. E. Saupe
+C.&nbsp;M.&nbsp;Malanoski, S.&nbsp;Finnegan, **E.&nbsp;C.&nbsp;Huang**, L.&nbsp;Blake, C.&nbsp;Mac&nbsp;Niocaill, E.&nbsp;E.&nbsp;Saupe
 <br>
 *Science* (2026)
 <br>
