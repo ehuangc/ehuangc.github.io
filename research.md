@@ -4,6 +4,14 @@ show_in_nav: true
 nav_order: 2
 ---
 
+**Systematic inference of biological relatedness across the global ancient DNA record**
+<br>
+**E.&nbsp;C.&nbsp;Huang**, H.&nbsp;Ringbauer
+<br>
+*bioRxiv* (2026)
+<br>
+\[[bioRxiv](https://www.biorxiv.org/content/10.64898/2026.11.19.767913){:target="_blank" rel="noopener noreferrer"}\] \[[GitHub](https://github.com/ehuangc/fastpmr){:target="_blank" rel="noopener noreferrer"}\] \[[Tweet](https://x.com/edwardhuangc/status/2124525464014229939){:target="_blank" rel="noopener noreferrer"}\]
+
 **Message in a bottleneck: Nested founder effects from French Polynesia to Rapa Nui and Hawai<span class="okina">ʻ</span>i**
 <br>
 C.&nbsp;Shanks\*, **E.&nbsp;C.&nbsp;Huang**\*, C.&nbsp;Thomassin, <span class="nowrap">A.-K.&nbsp;Emde</span>, V.&nbsp;Rodière, M.&nbsp;Moraga, K.&nbsp;Sandoval, T.&nbsp;Merriman, T.&nbsp;Pascart, A.&nbsp;Moreno-Estrada, S.&nbsp;E.&nbsp;Castel, K.&nbsp;Fox, A.&nbsp;G.&nbsp;Ioannidis
