@@ -1,7 +1,7 @@
 ---
 title: Miscellanea
 show_in_nav: true
-nav_order: 3
+nav_order: 4
 ---
 
 Some of my favorite pieces of the internet.
